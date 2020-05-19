@@ -59,6 +59,6 @@ After having build the project (see above), you can call the conveter like this:
 2) Copy openedifact-converter-2.2-SNAPSHOT.jar as well as the xsd jars for the version you like to use (e.g. openedifact-xsd-libs-07A-1.1-SNAPSHOT.jar) in your testing directory
 
 3) Issue java -cp openedifact-converter-2.2-SNAPSHOT.jar:openedifact-xsd-libs-<your version>-1.1-SNAPSHOT.jar com.sapstern.openedifact.run.ConverterRunner 
-   -process <flat/xml> -fileIn <your xml/edi file> 
-   -ns <your can put your xml namespace here only if converting to flat>
+   -process flat/xml -fileIn your xml/edi file 
+   -ns you can put your xml namespace here only if converting to flat
    
